@@ -1,0 +1,10 @@
+.bundle
+/vendor/bundle
+/log/*
+/tmp/*
+.DS_Store
+.idea
+.vscode
+.byebug_history
+*.gem
+*.swp
